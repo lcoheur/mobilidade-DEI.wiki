@@ -2,7 +2,7 @@
 
 É na PLA que indicas as UCs que farás no destino e as UCs da LEIC/LETI/MEIC/METI às quais pretendes ter equivalências; neste documento deves apresentar os links de todas as UCs em causa (quer do destino, quer da LEIC/MEIC/METI), de modo a que a CM-DEI possa avaliar as sinergias entre estas. 
 
-Template da PLA: [aqui](./PLA.xlsx) 
+Template da PLA: [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/PLA.xlsx) 
 Instruções para o preenchimento da PLA: [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/exemplo-PLA.pdf).
 
 **Atenção:**
@@ -72,9 +72,9 @@ O PEI e o LA são feitos com base na PLA. Depois de aprovada a PLA pela CM-DEI, 
 o PEI. Os alunos cuja universidade de acolhimento é na Europa terão de fazer também o LA.
 
 - Template do PEI: anexado ao e-mail que recebeste do NMPI
-- Instruções para o preenchimento do PEI: [aqui](./exemplo-PEI.pdf)
+- Instruções para o preenchimento do PEI: [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/exemplo-PEI.pdf)
 - Template do LA: anexado ao e-mail que recebeste do NMPI
-- Instruções para o preenchimento do LA: [aqui](./exemplo-LA.pdf)
+- Instruções para o preenchimento do LA: [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/exemplo-LA.pdf)
  
 Quando completares o PEI (e o LA se na Europa) deves enviá-lo(s) de para CM-DEI (**REPLY** aos mails trocados anteriormente com a CM-DEI, sff) e aguardar de novo serenamente que seja(m) validado(s) e assinado(s).
 
