@@ -13,14 +13,18 @@ Contact: mobilidade@dei.tecnico.ulisboa.pt
 
 - Do not contact us via our private emails — they will not be answered (always use mobilidade@dei.tecnico.ulisboa.pt).
 
-- When you send an email on a given topic, a ticket is opened. Please always reply in the same thread, that is, **always REPLY** to the first email you sent us.
+- When you send an email on a given topic, a ticket is opened. Please **always REPLY** to the first email you sent us.
 
-- In case you decide to change any of the courses in your Learning Agreement, please carefully check the NMPI page and take the following into consideration:
+- In case you decide to change any of the courses in your Learning Agreement, please take the following into consideration:
 
-a) You were given priority when choosing your courses, but if you want to change them now, **you will lose that priority** and be placed in line with other students who want to take that course (and some courses are almost always full);
+a) You were given priority when choosing your courses, but if you want to change them now, **you will lose that priority** and be placed in line with other students who want to take that course;
 
-b) Please note that **you must take at least 50% of your courses in MEIC/METI**;
+b) Notice that some courses are almost always full. You can check which are the courses with available places: [here](https://arsr.inesc-id.pt/~ptgm/meic.html) (bottom of the page);
 
-c) Before sending us any document with changes, these must be validated and signed by your home university coordinator;
+c) Please note that **you must take at least 50% of your courses in MEIC/METI**;
 
-d) Also, notice that classes are held on **two campuses: Alameda campus and Oeiras campus** and that **Oeiras campus is outside Lisbon**. When signing up for class groups/labs, make sure you are enrolling in the correct campus.
+d) Before sending us any document with changes, if you are an Erasmus student (Europe) these must be validated and signed by your home university coordinator. If you came from outside Europe, please contact outsideeurope@tecnico.ulisboa.pt to request the document to be signed (in case you don't have it yet);
+
+e) After having all the documents signed contact the Erasmus Team or the Outside Europe team, and they will tell you how to enrol in the new courses;
+
+f) Finally, notice that classes are held on **two campuses: Alameda campus and Oeiras campus** and that **Oeiras campus is outside Lisbon**. When signing up for class groups/labs, make sure you are enrolling in the correct campus.
