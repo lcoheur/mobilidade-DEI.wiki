@@ -1,6 +1,6 @@
 ### Como se faz a Proposta do Learning Agreement (PLA)?
 
-É na PLA que indicas as UCs que farás no destino e as UCs da LEIC/LETI/MEIC/METI às quais pretendes ter equivalências; neste documento deves apresentar os links de todas as UCs em causa (quer do destino, quer da LEIC/MEIC/METI), de modo a que a CM-DEI possa avaliar as sinergias entre estas. 
+É na PLA que indicas as UCs que farás no destino e as UCs da LEIC/LETI/MEIC/METI às quais pretendes ter equivalências; neste documento deves apresentar os links de todas as UCs em causa (quer do destino, quer da LEIC/MEIC/METI), de modo a que a CM-DEI possa avaliar as sinergias entre estas. Podes seguir o processo habitual (download dos documentos abaixo) ou usar a aplicação que estamos a desenvolver (e que faz automaticamente os restantes documentos) que podes descarregar [aqui](https://web.tecnico.ulisboa.pt/ist1102630/).
 
 Template da PLA: [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/PLA.xlsx) 
 Instruções para o preenchimento da PLA: [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/exemplo-PLA.pdf).
