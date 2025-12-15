@@ -35,7 +35,7 @@ Templates de documentos eventualmente necessários: [English Studies Declaration
 
 ### Sessões de atendimento (setembro a junho)
 
-Quartas-feiras, das 12h20 às 13h [zoom](https://videoconf-colibri.zoom.us/j/9508949325). Se ninguém aparecer nos primeiros 10 minutos considera-se a sessão encerrada. Não haverá sessão nos dias 1 e 29 de Outubro.
+Quartas-feiras, das 12h20 às 13h [zoom](https://videoconf-colibri.zoom.us/j/9508949325). Se ninguém aparecer nos primeiros 10 minutos considera-se a sessão encerrada. Não haverá sessão nos dias 17, 24 e 31 de Dezembro, nem no dia 25 de Fevereiro (enviem mail em caso de necessidade).
 
 ### FAQs
 
