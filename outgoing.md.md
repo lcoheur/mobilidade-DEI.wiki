@@ -33,4 +33,6 @@ Procedimentos para preenchimento dos documentos finais (PEF): [aqui](finais.md)
 
 Templates de documentos eventualmente necessários: [English Studies Declaration](https://github.com/lcoheur/mobilidade-DEI/raw/main/english.docx) / [Nomination Letter](https://github.com/lcoheur/mobilidade-DEI/raw/main/nomination.docx)
 
+### FAQs
+
 Podes encontrar as respostas a algumas perguntas frequentes [aqui](./faqs.md)
