@@ -30,10 +30,14 @@ Depois de submeteres na plataforma do destino a documentação indicada pelo NMP
 
 ### Alterações ao Plano de Estudos Inicial e Learning Agreement
 
-Por vezes (e infelizmente) pode ser necessário fazer alterações à documentação descrita à parte. A nova documentação terá de ser de novo aprovada pela CM-DEI. Vê na página como preencher estes documentos.
+Por vezes (e infelizmente) pode ser necessário fazer alterações à documentação descrita à parte. A nova documentação terá de ser de novo aprovada pela CM-DEI. 
+
+Vê na página como preencher estes documentos.
 
 ### Regresso
 
-Quando regressares e para fechares este processo, deves recolher e fazer assinar um conjunto de documentos. Vê na página como preencher estes documentos.
+Quando regressares e para fechares este processo, deves recolher e fazer assinar um conjunto de documentos. 
+
+Vê na página como preencher estes documentos.
 
 ***Desejamos-te uma experiência fantástica!***
