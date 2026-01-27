@@ -33,10 +33,4 @@ Procedimentos para preenchimento dos documentos finais (PEF): [aqui](finais.md)
 
 Templates de documentos eventualmente necessários: [English Studies Declaration](https://github.com/lcoheur/mobilidade-DEI/raw/main/english.docx) / [Nomination Letter](https://github.com/lcoheur/mobilidade-DEI/raw/main/nomination.docx)
 
-### Sessões de atendimento (setembro a junho)
-
-Quartas-feiras, das 12h20 às 13h [zoom](https://videoconf-colibri.zoom.us/j/9508949325). Se ninguém aparecer nos primeiros 10 minutos considera-se a sessão encerrada. Não haverá sessão nos dias 17, 24 e 31 de Dezembro, nem no dia 25 de Fevereiro (enviem mail em caso de necessidade).
-
-### FAQs
-
 Podes encontrar as respostas a algumas perguntas frequentes [aqui](./faqs.md)
