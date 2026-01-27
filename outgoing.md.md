@@ -23,7 +23,7 @@ Podes obter junto ao Núcleo de Mobilidade e Parcerias Internacionais (NMPI) inf
 
 ### Documentação
 
-Overview do Processo: [aqui](./overview.md)
+Overview do Processo: [aqui](./overview.md) <-- Vá, lê para perceberes o que tens de fazer (no geral)
 
 Procedimentos para preenchimento dos documentos iniciais (PLA, LA e PEI): [aqui](./iniciais.md)
 
