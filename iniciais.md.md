@@ -1,4 +1,4 @@
-### Que documentos tenho de preencher e para que servem?
+### Que documentos tenho de preencher inicialmente e para que servem?
 
 Tens de preencher dois documentos (que serão posteriormente assinados por nós): 
 - o Plano de Estudos Inicial (PEI) (interno, IST e único documento a preencher se a tua mobilidade for para fora da Europa). 
