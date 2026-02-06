@@ -32,7 +32,7 @@ A: Se fores fazer um erasmus na Europa tens de apresentar um plano de trabalhos 
 A: O total de ECTS no mestrado é de 120 ECTS, mas é permitido que faças 126 ECTS. Nota que podes pedir equivalência entre disciplinas extra e Actividades Extracurriculares (vê a pergunta acima).
 
 ### Q: Tenho de me inscrever e fazer todas as disciplinas/ECTS a que me propus?
-A: As disciplinas não realizadas serão ignoradas. No entanto, lembramos que é necessária a realização de um número mínimo de ECTs em UCs técnicas no destino para a não devolução da bolsa (e nota que estas não podem ser UCs extra-curriculares e não podem ser cursos de língua). Podes encontrar essa informação no regulamento acima.
+A: As disciplinas não realizadas serão ignoradas. No entanto, lembramos que é necessária a realização de um número mínimo de ECTs em UCs técnicas no destino para a não devolução da bolsa (e nota que estas não podem ser UCs extra-curriculares e não podem ser cursos de língua). Podes encontrar essa informação no [regulamento](https://aai.tecnico.ulisboa.pt/files/sites/52/regulamento-de-programas-de-mobilidade-de-estudantes-do-ist-maio24.pdf).
 
 ### Q: Como é que sei que notas vou ter? Como se converte um “Pass”?
 A: A conversão de notas é feita segundo tabulações oficiais. Se a nota for “Pass” (booleano) será atribuída a nota equivalente à tua média de curso.
