@@ -1,11 +1,11 @@
 ### Q: Onde posso encontrar mais informação sobre a mobilidade?
-A: Podes encontrar mais documentação disponibilizada pelo NMPI. Página do NMPI [aqui](https://aai.tecnico.ulisboa.pt/nucleo-de-mobilidade-e-parcerias-internacionais/english-do-tecnico-para-o-mundo/), regulamento [aqui](https://aai.tecnico.ulisboa.pt/files/sites/52/regulamento-de-programas-de-mobilidade-de-estudantes-do-ist-maio24.pdf). Deves ler esta documentação com atenção.
+A: Podes encontrar mais documentação disponibilizada pelo NMPI. Página do NMPI [aqui](https://aai.tecnico.ulisboa.pt/nucleo-de-mobilidade-e-parcerias-internacionais/english-do-tecnico-para-o-mundo/) e regulamento [aqui](https://aai.tecnico.ulisboa.pt/files/sites/52/regulamento-de-programas-de-mobilidade-de-estudantes-do-ist-maio24.pdf). Deves ler esta documentação com atenção.
 
 ### Q: Posso fazer mobilidade na nível da licenciatura?
-Sim, no 2º semestre do terceiro ano, mas é mais difícil garantir o alinhamento da oferta curricular (e em Inglês) no período de mobilidade nos destinos de interesse. Por exemplo, o PIC1 pode ser feito em mobilidade, mas deverá ter equivalência a uma disciplina mais de projecto. Quando escolheres a universidade de acolhimento deves ter estes elementos em atenção. 
-
+Sim, no 2º semestre do terceiro ano, mas é mais difícil garantir o alinhamento da oferta curricular (e em Inglês) no período de mobilidade nos destinos de interesse. Por exemplo, o PIC1 pode ser feito em mobilidade, mas deverá ter equivalência a uma UC mais de projecto. Quando escolheres a universidade de acolhimento deves ter estes elementos em atenção (em especial se as UCs são dadas numa língua que domines).
+ 
 ### Q: No mail que recebi do NMPI dizem “No caso do TOR...”. O que é o TOR?
-A: TOR é o acrónimo para “Transcript of Records”. Na prática é um documento gerado automaticamente a partir do Fénix com as disciplinas que realizaste, notas, etc. Podes obter o TOR no fénix (escolhe a versão em Inglês) e, como é dito no email enviado pelo NMPI (erasmus@tecnico.ulisboa.pt), são eles que o carimbam (validam), não a mobilidade do DEI. 
+A: TOR é o acrónimo para “Transcript of Records”. Na prática é um documento gerado automaticamente a partir do Fénix com as UCs que realizaste, notas, etc. Podes obter o TOR no fénix (escolhe a versão em Inglês) e, como é dito no email enviado pelo NMPI (erasmus@tecnico.ulisboa.pt), são eles que o carimbam (validam), não a mobilidade do DEI. 
 
 Já agora: quando regressares, terás de entregar um documento igualmente chamado TOR, com as UCs que realizaste na universidade de acolhimento.
 
