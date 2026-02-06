@@ -18,11 +18,11 @@ Podes obter junto ao Núcleo de Mobilidade e Parcerias Internacionais (NMPI) - e
 
 Overview do Processo: [aqui](./overview.md)
 
-Procedimentos para preenchimento dos documentos iniciais (PLA, LA e PEI): [aqui](./iniciais.md)
+Documentos iniciais (PLA, LA e PEI): [aqui](./iniciais.md)
 
-Procedimentos para preenchimento dos documentos de alteração (Changes LA ou APEI): [aqui](./alterações.md)
+Documentos de alteração (Changes LA): [aqui](./alterações.md)
 
-Procedimentos para preenchimento dos documentos finais (PEF): [aqui](finais.md)
+Documentos finais (PEF): [aqui](finais.md)
 
 Templates de documentos eventualmente necessários: [English Studies Declaration](https://github.com/lcoheur/mobilidade-DEI/raw/main/english.docx) / [Nomination Letter](https://github.com/lcoheur/mobilidade-DEI/raw/main/nomination.docx)
 
