@@ -1,5 +1,5 @@
 ### Q: Onde posso encontrar mais informação sobre a mobilidade?
-A: Podes encontrar mais documentação disponibilizada pelo NMPI aqui e aqui. Deves ler esta documentação com atenção.
+A: Podes encontrar mais documentação disponibilizada pelo NMPI [aqui](https://aai.tecnico.ulisboa.pt/nucleo-de-mobilidade-e-parcerias-internacionais/english-do-tecnico-para-o-mundo/). Deves ler esta documentação com atenção.
 
 ### Q: Posso fazer mobilidades de estudos ao nível da licenciatura?
 É muito difícil garantir o alinhamento da oferta curricular em Inglês no período de mobilidade nos destinos de interesse. Neste contexto, a coordenação apenas apoia mobilidades de estudos em que o candidato pré-validou sinergias, evitando assim a presença de riscos que possam condicionar a conclusão da licenciatura. De notar que mesmo nestes casos, verifica-
