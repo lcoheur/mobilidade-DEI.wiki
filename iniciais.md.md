@@ -6,9 +6,9 @@ Tens de preencher dois documentos (que serão posteriormente assinados por nós)
 
 É nestes documentos que indicas as UCs que farás na Universidade de Acolhimento e as UCs da LEIC/LETI/MEIC/METI às quais pretendes ter equivalência (tem de haver afinidade de matérias e nas correspondências de ECTS). Estes documentos têm de ser aprovados pelos teus coordenadores de mobilidade, antes de sere submetidos à Universidade de Acolhimento.
 
-### Como se faz o Plano de Estudos Inicial (PEI) e o Learning Agreement (LA)?
+### Como preencho esses documentos?
 
-Sugerimos que uses a aplicação que estamos a desenvolver (e que faz automaticamente os restantes documentos) que se encontra [aqui](https://web.tecnico.ulisboa.pt/ist1102630/) que gera estes documentos. Antes de começar a usar a aplicação, lê com atenção o que se segue. Perguntas cuja resposta esteja abaixo não serão respondidas.
+Sugerimos que uses a aplicação que estamos a desenvolver (que os gera automaticamente). A aplicação encontra-se [aqui](https://web.tecnico.ulisboa.pt/ist1102630/). Antes de começar a usar a aplicação, lê com atenção o que se segue. Perguntas cuja resposta esteja abaixo não serão respondidas.
 
 ### Que regras tenho de respeitar nestas equivalências?
 
