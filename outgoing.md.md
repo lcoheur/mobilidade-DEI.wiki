@@ -10,7 +10,7 @@ Podes obter junto ao Núcleo de Mobilidade e Parcerias Internacionais (NMPI) - e
 **Atenção:**
 
 - Não nos contactes via os nossos emails privados que não terás resposta.
-- Quando envias um email sobre um dado assunto é aberto um ticket. Por favor, responde sempre na mesma thread, ou seja, **faz sempre REPLY** ao primeiro mail que enviares.
+- Quando envias um email sobre um dado assunto é aberto um ticket. Por favor, responde sempre na mesma thread, ou seja, **faz sempre REPLY** ao primeiro mail que enviares. Idealmente, no primeiro email que nos enviares põe no subject o teu número e nome.
 - Ao longo de todo o processo vai ser preciso reunir documentação variada. Estamos sobrecarregados com trabalho, pelo que não contes com respostas imediatas, nem com tolerância para atrasos. Por vezes vamos ter de trocar vários emails até se convergir para uma solução, portanto trata de todo o processo atempadamente.
 - Nota que é da tua responsabilidade ler os regulamentos e apresentar propostas que cumpram todas as regras.
 
