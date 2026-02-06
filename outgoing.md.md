@@ -2,10 +2,8 @@
 Estás na página da coordenação da Mobilidade do DEI (doravante CM-DEI).
 
 - Coordenadores: Prof. Luísa Coheur e Prof. Miguel Matos
-
-- Secretariado: Lucília Abreu
-
-- Contacto: mobilidade@dei.tecnico.ulisboa.pt
+- Secretariado: Ricardo Carvalho Rodrigues e Lucília Abreu
+- Contacto: **mobilidade@dei.tecnico.ulisboa.pt**
 
 Podes obter junto ao Núcleo de Mobilidade e Parcerias Internacionais (NMPI) informação logística, sobre bolsas, prazos de candidatura, regulamentos, etc. O CM-DEI trata exclusivamente da documentação relativa à componente curricular.
 
