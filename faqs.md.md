@@ -1,14 +1,13 @@
 ### Q: Onde posso encontrar mais informação sobre a mobilidade?
 A: Podes encontrar mais documentação disponibilizada pelo NMPI [aqui](https://aai.tecnico.ulisboa.pt/nucleo-de-mobilidade-e-parcerias-internacionais/english-do-tecnico-para-o-mundo/). Deves ler esta documentação com atenção.
 
-### Q: Posso fazer mobilidades de estudos ao nível da licenciatura?
-É muito difícil garantir o alinhamento da oferta curricular em Inglês no período de mobilidade nos destinos de interesse. Neste contexto, a coordenação apenas apoia mobilidades de estudos em que o candidato pré-validou sinergias, evitando assim a presença de riscos que possam condicionar a conclusão da licenciatura. De notar que mesmo nestes casos, verifica-
-se depois que os horários das disciplinas escolhidas são muitas vezes incompatíveis, obrigando a redefinir as equivalências com poucas escolhas possíveis; o aluno arrisca-se assim a voltar e ter de realizar as disciplinas às quais era esperado ter equivalência.
+### Q: Posso fazer mobilidade na nível da licenciatura?
+Sim, no 2º semestre do terceiro ano, mas é mais difícil garantir o alinhamento da oferta curricular (e em Inglês) no período de mobilidade nos destinos de interesse. Por exemplo, o PIC1 pode ser feito em mobilidade, mas deverá ter equivalência a uma disciplina mais de projecto. Quando escolheres a universidade de acolhimento deves ter estes elementos em atenção. 
 
 ### Q: No mail que recebi do NMPI dizem “No caso do TOR...”. O que é o TOR?
 A: TOR é o acrónimo para “Transcript of Records”. Na prática é um documento gerado automaticamente a partir do Fénix com as disciplinas que realizaste, notas, etc. Podes obter o TOR no fénix (escolhe a versão em Inglês) e, como é dito no email enviado pelo NMPI (erasmus@tecnico.ulisboa.pt), são eles que o carimbam (validam), não a mobilidade do DEI. 
 
-Já agora: quando regressares, terás de entregar um documento igualmente chamado TOR, com as Ucs que realizaste na universidade de acolhimento.
+Já agora: quando regressares, terás de entregar um documento igualmente chamado TOR, com as UCs que realizaste na universidade de acolhimento.
 
 ### Q: Os meus colegas já sabem os prazos para a entrega da documentação, mas eu ainda não fui contactado pelo NMPI. Haverá algum problema?
 A: Esses prazos dependem da universidade de acolhimento; por isso, os alunos recebem mails em alturas diferentes se forem para universidades de acolhimento diferentes. Ainda assim, em caso de dúvida, contactem o NMPI (que são quem sabe os prazos de cada universidade). Note que nada impede que comeces a tratar do PLA (e posteriormente LA e PEI), mesmo
