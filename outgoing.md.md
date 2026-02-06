@@ -5,7 +5,7 @@ Estás na página da coordenação da Mobilidade do DEI (doravante CM-DEI).
 - Secretariado: Ricardo Carvalho Rodrigues e Lucília Abreu
 - Contacto: **mobilidade@dei.tecnico.ulisboa.pt**
 
-Podes obter junto ao Núcleo de Mobilidade e Parcerias Internacionais (NMPI) informação logística, sobre bolsas, prazos de candidatura, regulamentos, etc. O CM-DEI trata exclusivamente da documentação relativa à componente curricular.
+Podes obter junto ao Núcleo de Mobilidade e Parcerias Internacionais (NMPI) informação logística, sobre bolsas, prazos de candidatura, regulamentos, etc. **Nós tratamos da documentação relativa à componente curricular**.
 
 - Contactos: erasmus@tecnico.ulisboa.pt (Europa) e outsideeurope@tecnico.ulisboa.pt (fora da Europa).
 
