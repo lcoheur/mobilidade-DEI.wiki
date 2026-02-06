@@ -1,22 +1,17 @@
 ### Olá!
-Estás na página da coordenação da Mobilidade do DEI (doravante CM-DEI). Tratamos apenas da documentação relativa à componente curricular
+Estás na página da coordenação da Mobilidade do DEI (doravante CM-DEI). Tratamos **apenas** da documentação relativa à componente curricular
 
 - Coordenadores: Prof. Luísa Coheur e Prof. Miguel Matos
 - Secretariado: Ricardo Carvalho Rodrigues e Lucília Abreu
-- Contacto: **mobilidade@dei.tecnico.ulisboa.pt**
+- Contacto: mobilidade@dei.tecnico.ulisboa.pt
 
 Podes obter junto ao Núcleo de Mobilidade e Parcerias Internacionais (NMPI) - erasmus@tecnico.ulisboa.pt (Europa) e outsideeurope@tecnico.ulisboa.pt (fora da Europa) - informação logística, sobre bolsas, prazos de candidatura, regulamentos, etc.
 
-- Contactos: erasmus@tecnico.ulisboa.pt (Europa) e outsideeurope@tecnico.ulisboa.pt (fora da Europa).
-
 **Atenção:**
 
-- Não nos contactes via os nossos emails privados que não terás resposta. 
-
+- Não nos contactes via os nossos emails privados que não terás resposta.
 - Quando envias um email sobre um dado assunto é aberto um ticket. Por favor, responde sempre na mesma thread, ou seja, **faz sempre REPLY** ao primeiro mail que enviares.
-
-- Ao longo de todo o processo vai ser preciso reunir documentação variada. Nota que estamos completamente sobrecarregados com trabalho e não contes com respostas imediatas, nem com tolerâncias para atrasos. Por vezes vamos ter de trocar emails até se convergir para uma solução, portanto trata de todo o processo atempadamente.
-
+- Ao longo de todo o processo vai ser preciso reunir documentação variada. Estamos sobrecarregados com trabalho, pelo que não contes com respostas imediatas, nem com tolerância para atrasos. Por vezes vamos ter de trocar vários emails até se convergir para uma solução, portanto trata de todo o processo atempadamente.
 - Nota que é da tua responsabilidade ler os regulamentos e apresentar propostas que cumpram todas as regras.
 
 ### Documentação
@@ -33,4 +28,4 @@ Templates de documentos eventualmente necessários: [English Studies Declaration
 
 ### FAQs
 
-Podes encontrar as respostas a algumas perguntas frequentes [aqui](./faqs.md)
+Podes encontrar as respostas a perguntas frequentes [aqui](./faqs.md)
