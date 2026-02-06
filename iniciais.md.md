@@ -36,7 +36,7 @@ Sim, ao usar a aplicação deves garantir que os links associados a cada discipl
 
 ### E o que faço ao documento gerado pela aplicação?
 
-Deves enviar de para mobilidade@dei.ulisboa.pt (faz **SEMPRE REPLY** a potenciais mails trocados anteriormente, sff) e aguardar serenamente que seja validado e assinado, ou que entremos em contacto contigo se alguma coisa não estiver ok.
+Deves enviar de para mobilidade@dei.tecnico.ulisboa.pt (faz **SEMPRE REPLY** a potenciais mails trocados anteriormente, sff) e aguardar serenamente que seja validado e assinado, ou que entremos em contacto contigo se alguma coisa não estiver ok.
 
 ### E o que faço com os documentos, depois de assinados?
 
