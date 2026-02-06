@@ -1,5 +1,5 @@
 ### Q: Onde posso encontrar mais informação sobre a mobilidade?
-A: Podes encontrar mais documentação disponibilizada pelo NMPI [aqui](https://aai.tecnico.ulisboa.pt/nucleo-de-mobilidade-e-parcerias-internacionais/english-do-tecnico-para-o-mundo/). Deves ler esta documentação com atenção.
+A: Podes encontrar mais documentação disponibilizada pelo NMPI. Página do NMPI [aqui](https://aai.tecnico.ulisboa.pt/nucleo-de-mobilidade-e-parcerias-internacionais/english-do-tecnico-para-o-mundo/), regulamento [aqui] (https://aai.tecnico.ulisboa.pt/files/sites/52/regulamento-de-programas-de-mobilidade-de-estudantes-do-ist-maio24.pdf). Deves ler esta documentação com atenção.
 
 ### Q: Posso fazer mobilidade na nível da licenciatura?
 Sim, no 2º semestre do terceiro ano, mas é mais difícil garantir o alinhamento da oferta curricular (e em Inglês) no período de mobilidade nos destinos de interesse. Por exemplo, o PIC1 pode ser feito em mobilidade, mas deverá ter equivalência a uma disciplina mais de projecto. Quando escolheres a universidade de acolhimento deves ter estes elementos em atenção. 
