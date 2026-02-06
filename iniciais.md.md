@@ -48,14 +48,18 @@ Se a aplicação não estiver a funcionar (reporta o bug [aqui](mailto:mobilidad
 
 Primeiro tens de preencher um excel com os links, a Proposta de Learning Agreement (PLA):
 
-Template da PLA: [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/PLA.xlsx) 
+Template da PLA: [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/PLA.xlsx)
+
 Instruções para o preenchimento da PLA: [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/exemplo-PLA.pdf).
 
 Depois, do PLA aprovado, tens de preencher o PEI (todos) e o LA (Europa) com base na PLA:
 
 - Template do PEI: anexado ao e-mail que recebeste do NMPI
+
 - Instruções para o preenchimento do PEI: [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/exemplo-PEI.pdf)
+
 - Template do LA: anexado ao e-mail que recebeste do NMPI
+
 - Instruções para o preenchimento do LA: [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/exemplo-LA.pdf)
 
 
