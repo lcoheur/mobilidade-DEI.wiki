@@ -40,7 +40,7 @@ Deves enviar o documento para mobilidade@dei.tecnico.ulisboa.pt (faz SEMPRE **RE
 
 ### E o que faço com os documentos, depois de assinados?
 
-Vais receber apenas o PEI se a tua mobilidade for para fora da Europa, e o PEI e LA se for na Europa. o PEI deve ser submetido ao NMPI; o LA faz parte dos documentos a ser submetidos na plataforma de destino.
+Vais receber apenas o PEI se a tua mobilidade for para fora da Europa, e o PEI e LA se for na Europa. O PEI deve ser submetido ao NMPI; o LA faz parte dos documentos a ser submetidos na plataforma de destino.
 
 ### Nota final
 
