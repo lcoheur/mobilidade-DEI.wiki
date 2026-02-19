@@ -12,6 +12,6 @@ Nota que:
 
 3- Preencher parcialmente o PEF (não preencher as notas). Instruções para preenchimento [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/exemplo-PEF.pdf).
 
-4- Enviar o PEF e o TOR para a CM-DEI (idealmente fazendo reply aos e-mails anteriores).
+4- **Enviar o PEF e o TOR** para a CM-DEI (fazendo reply aos e-mails anteriores).
 
-Depois de finalizado receberás o PEF assinado pela CM-DEI por email. Deverás assiná-lo e enviá-lo de novo para a CM-DEI. Todo o teu processo será depois submetido ao NMPI pela CM-DEI para homologação do Conselho Científico. Deves aguardar pela notificação da Área Académica para tomar conhecimento das equivalências homologadas.
+Depois (aguarda serenamente) receberás o PEF assinado pela CM-DEI por email. Deverás assiná-lo e enviá-lo de novo para a CM-DEI. Todo o teu processo será depois submetido ao NMPI pela CM-DEI para homologação do Conselho Científico. Deves aguardar pela notificação da Área Académica para tomar conhecimento das equivalências homologadas.
