@@ -26,6 +26,8 @@ Documentos finais (PEF): [aqui](finais.md)
 
 Templates de documentos eventualmente necessários: [English Studies Declaration](https://github.com/lcoheur/mobilidade-DEI/raw/main/english.docx) / [Nomination Letter](https://github.com/lcoheur/mobilidade-DEI/raw/main/nomination.docx)
 
+Discord: [aqui](https://discord.gg/QPycYGYG)
+
 ### FAQs
 
 Podes encontrar as respostas a perguntas frequentes [aqui](./faqs.md)
