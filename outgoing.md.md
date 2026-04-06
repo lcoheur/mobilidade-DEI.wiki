@@ -24,7 +24,7 @@ Documentos de alteração (Changes LA): [aqui](./alterações.md)
 
 Documentos finais (PEF): [aqui](finais.md)
 
-Templates de documentos eventualmente necessários: [English Studies Declaration](https://github.com/lcoheur/mobilidade-DEI/raw/main/english.docx) / [Nomination Letter](https://github.com/lcoheur/mobilidade-DEI/raw/main/nomination.docx)
+Templates de documentos eventualmente necessários (que podem agora ser obtidos via a plataforma maravilha): [English Studies Declaration](https://github.com/lcoheur/mobilidade-DEI/raw/main/english.docx) / [Nomination Letter](https://github.com/lcoheur/mobilidade-DEI/raw/main/nomination.docx)
 
 Discord: [aqui](https://discord.gg/QPycYGYG)
 
