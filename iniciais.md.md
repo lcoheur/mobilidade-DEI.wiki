@@ -34,10 +34,6 @@ Sugerimos que uses a aplicação que estamos a desenvolver (que os gera automati
 
 Sim, ao usar a aplicação deves garantir que os links associados a cada disciplina funcionam correctamente e apontam exactamente para as disciplinas em causa (nos casos em que as universidades não disponibilizam links para as UCs, coloca no campo das observações os seus conteúdos), de modo a que possamos avaliar as sinergias entre as UCs. 
 
-### E o que faço ao documento gerado pela aplicação?
-
-Deves enviar o documento para mobilidade@dei.tecnico.ulisboa.pt (faz SEMPRE **REPLY** a potenciais mails trocados anteriormente, sff). Depois deves aguardar serenamente que seja validado e assinado, ou que entremos em contacto contigo se alguma coisa não estiver ok.
-
 ### E o que faço com os documentos, depois de assinados?
 
 Vais receber apenas o PEI se a tua mobilidade for para fora da Europa, e o PEI e LA se for na Europa. O PEI deve ser submetido ao NMPI; o LA faz parte dos documentos a ser submetidos na plataforma de destino.
