@@ -34,8 +34,11 @@ A: O total de ECTS no mestrado é de 120 ECTS, mas é permitido que faças 126 E
 ### Q: Tenho de me inscrever e fazer todas as disciplinas/ECTS a que me propus?
 A: As disciplinas não realizadas serão ignoradas. No entanto, lembramos que é necessária a realização de um número mínimo de ECTs em UCs técnicas no destino para a não devolução da bolsa (e nota que estas não podem ser UCs extra-curriculares e não podem ser cursos de língua). Podes encontrar essa informação no [regulamento](https://aai.tecnico.ulisboa.pt/files/sites/52/regulamento-de-programas-de-mobilidade-de-estudantes-do-ist-maio24.pdf).
 
-### Q: Como é que sei que notas vou ter? Como se converte um “Pass”?
-A: A conversão de notas é feita segundo tabulações oficiais. Se a nota for “Pass” (booleano) será atribuída a nota equivalente à tua média de curso.
+### Q: Como é que sei que notas vou ter?
+A: A conversão de notas é feita segundo tabulações oficiais. 
+
+### Q: Como se converte um “Pass”?
+A: Se a nota for “Pass” (booleano) será atribuído um "Pass" (possível na ULisboa). Essa UC conta para os ECTS, mas não para a média (antes atribuíamos a média do aluno; mas já não é necessário).
 
 ### Q: Estão-me a pedir um documento que ateste a minha proficiência em Inglês o que devo fazer? Tenho mesmo de ir fazer testes de Inglês?
 A: Podes adaptar uma template que fornecemos na nossa página, em que declaramos que tens aulas em Inglês aqui, pelo que o teu nível será suficiente. Normalmente esse documento basta. No entanto, para os destinos que exigirem certificação específica, terás mesmo de a realizar. Quanto ao documento enviado pelo NMPI, tal como é dito no mail que te enviaram, só o assinamos se tivermos provas certificadas.
