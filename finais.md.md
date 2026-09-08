@@ -10,8 +10,8 @@ Nota que:
 
 2- Aguardar que o NMPI te entregue o template a preencher (isto é, o Plano de Estudos Final (doravante PEF) em formato docx).
 
-3- Preencher parcialmente o PEF (não preencher as notas). Instruções para preenchimento [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/exemplo-PEF.pdf).
+3- Actualmente a plataforma maravilha deve permitir que preenchas parcialmente o PEF e depois fica da nossa parte o restante processo. Caso não seja possível usar a plataforma (a parte dos PEFs não foi ainda testada), deves preencher parcialmente o PEF (não preencher as notas), de acordo com as instruções para preenchimento [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/exemplo-PEF.pdf) e deves **enviar o PEF e o TOR** para a CM-DEI (fazendo reply aos e-mails anteriores). Se tudo correr bem, deves conseguir fazer tudo via plataforma maravilha.
 
-4- **Enviar o PEF e o TOR** para a CM-DEI (fazendo reply aos e-mails anteriores).
+4- Aguarda o nosso contacto (via plataforma ou email) para as assinaturas finais (este processo demora algum tempo).
 
-Depois (aguarda serenamente) receberás o PEF assinado pela CM-DEI por email. Deverás assiná-lo e enviá-lo de novo para a CM-DEI. Todo o teu processo será depois submetido ao NMPI pela CM-DEI para homologação do Conselho Científico. Deves aguardar pela notificação da Área Académica para tomar conhecimento das equivalências homologadas.
+5- Todo o teu processo será depois submetido ao NMPI pela CM-DEI para homologação do Conselho Científico. Deves aguardar pela notificação da Área Académica para tomar conhecimento das equivalências homologadas.
