@@ -45,7 +45,7 @@ Vais receber apenas o PEI se a tua mobilidade for para fora da Europa, e o PEI e
 
 ### Nota final
 
-Se a aplicação maravilha não estiver a funcionar, reporta, sff, o bug [aqui](mailto:mobilidadedei@gmail.com)) e aguarda serenamente. Em caso de desespero, façamos as coisas à moda antiga (o que é uma bela chatice):
+Se a aplicação maravilha não estiver a funcionar, reporta, sff, o bug [aqui](mailto:mobilidadedei@gmail.com) e aguarda serenamente. Em caso de desespero, façamos as coisas à moda antiga (o que é uma bela chatice):
 
 a) Primeiro tens de preencher um excel com os links, a Proposta de Learning Agreement (PLA):
 - Template da PLA: [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/PLA.xlsx)
