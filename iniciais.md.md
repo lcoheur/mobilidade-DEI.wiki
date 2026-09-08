@@ -23,7 +23,7 @@ Antes de começar a usar a aplicação, lê com atenção o que se segue. Pergun
 - No IST podes fazer qualquer UC de qualquer curso de 2º ou 3º ciclo da ULisboa como Opção Livre 1-4. De forma semelhante, em mobilidade, as Opções Livres 1-4 no IST podem ser emparelhadas com variadas UC na universidade de acolhimento (de Biologia, Arquitectura, Sueco, etc.) desde que NÃO tenhas já feito uma UC equivalente no IST;
 - As UCs de Actividades Extracurriculares I (AE I) e II (AE II) são exactamente isso: referentes a actividades extra currículo. Assim, não serão dadas equivalências entre UCs que façam parte do mestrado do destino e as UCs AE I e AE II do IST;
 - Se fores fazer PIC2 no IST no semestre em vais realizar a tua mobilidade terás de te inscrever nessa UC no Fénix e trabalhar remotamente com o teu(tua) orientador(a). Não deves pôr o PIC2 em nenhum documento de mobilidade, pois é uma UC interna;
-- Não te deves inscrever no IST em UCs que vais fazer na Universidade de Acolhimento.
+- Não te deves inscrever no IST em UCs que vais fazer na Universidade de Acolhimento;
 - Podes pedir equivalência ao PIC1, desde que encontres uma UC na Universidade de Acolhimento mais do tipo projecto.
 
 ### E como é com os ECTS?
