@@ -8,7 +8,11 @@ Tens de preencher dois documentos (que serão posteriormente assinados por nós)
 
 ### Como preencho esses documentos?
 
-Sugerimos que uses a aplicação que estamos a desenvolver (que os gera automaticamente). A aplicação encontra-se [aqui](https://mobilidade.dei.tecnico.ulisboa.pt). Antes de começar a usar a aplicação, lê com atenção o que se segue. Perguntas cuja resposta esteja abaixo não serão respondidas.
+Sugerimos que uses a aplicação que estamos a desenvolver (que os gera automaticamente). 
+
+A aplicação maravilha encontra-se [aqui](https://mobilidade.dei.tecnico.ulisboa.pt). 
+
+Antes de começar a usar a aplicação, lê com atenção o que se segue. Perguntas cuja resposta esteja abaixo não serão respondidas.
 
 ### Que regras tenho de respeitar nestas equivalências?
 
