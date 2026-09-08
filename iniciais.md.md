@@ -10,7 +10,7 @@ Tens de preencher dois documentos (que serão posteriormente assinados por nós)
 
 Sugerimos que uses a aplicação que estamos a desenvolver (que os gera automaticamente). 
 
-A aplicação maravilha encontra-se [aqui](https://mobilidade.dei.tecnico.ulisboa.pt). 
+A aplicação maravilha encontra-se [aqui](https://mobilidade.dei.tecnico.ulisboa.pt). <--- Muito importante (e maravilhoso)!!!
 
 Antes de começar a usar a aplicação, lê com atenção o que se segue. Perguntas cuja resposta esteja abaixo não serão respondidas.
 
