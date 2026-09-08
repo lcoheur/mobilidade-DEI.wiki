@@ -24,6 +24,7 @@ Antes de começar a usar a aplicação, lê com atenção o que se segue. Pergun
 - As UCs de Actividades Extracurriculares I (AE I) e II (AE II) são exactamente isso: referentes a actividades extra currículo. Assim, não serão dadas equivalências entre UCs que façam parte do mestrado do destino e as UCs AE I e AE II do IST;
 - Se fores fazer PIC2 no IST no semestre em vais realizar a tua mobilidade terás de te inscrever nessa UC no Fénix e trabalhar remotamente com o teu(tua) orientador(a). Não deves pôr o PIC2 em nenhum documento de mobilidade, pois é uma UC interna;
 - Não te deves inscrever no IST em UCs que vais fazer na Universidade de Acolhimento.
+- Podes pedir equivalência ao PIC1, desde que encontres uma UC na Universidade de Acolhimento mais do tipo projecto.
 
 ### E como é com os ECTS?
 
@@ -31,12 +32,12 @@ Antes de começar a usar a aplicação, lê com atenção o que se segue. Pergun
 - **Regra de ouro dos 10%** – o total ECTS a creditar no Técnico não pode exceder em mais de 10% o total de ECTS obtidos no destino (exemplo: um aluno que obtenha 22 ECTS no destino, pode creditar até 24 ECTS no Técnico). Nota que há uma exceção a esta regra para universidades que trabalham com UCs na base dos 5 ECTS. Excepcionalmente, 1 x 5, 2 x 5 e 3 x 5 ECTS permitem dar equivalência, respectivamente, a 1 x 6, 2 x 6 e 3 X 6 ECTS. Para 4 ou mais UCs deverás acrescentar outra UC para cobrir os ECTS em falta.
 - Tem em conta que nem sempre é possível fazer uma correspondência directa entre uma disciplina em mobilidade e uma disciplina no IST. Nesse caso, tenta fazer **correspondências em bloco** (ex: duas UCs em mobilidade de 4 ECTS cada podem corresponder a uma do IST de 6.0 ECTS; uma UC em mobilidade de 15 ECTS pode corresponder a duas do IST com 6.0 ECTS cada). Em todos estes casos, tem de haver afinidade entre as matérias lecionadas em cada bloco de UCs.
 - Se tiveres **restinhos de ECTS que queiras aproveitar** (por exemplo, fazes duas UCs de 7.5 ECTS que te dão equivalência a duas UCs de 6 ETCs, sobrando 3 ECTS) podes pedir equivalência a Opções Livres (1-4) com o número de ECTS sobrantes (no exemplo anterior, de 3 ECTS).
-- **Se tiveres de indicar mais ECTS do que os que podes/queres fazer no IST**, as UCs “extra” devem aparecer como “Actividades Extracurriculares” ou “Extracurricular activities” (não confundir com Actividades Extracurriculares I e II), com ECTS associados. No Plano de Estudos Final aparecerão num campo à parte, fora do apuramento final da média de curso e do cálculo do bolo de ECTS; também vão aparecer no teu diploma de estudos (suplemento à carta de curso).
+- **Se tiveres de indicar mais ECTS do que os que podes/queres fazer no IST**, as UCs “extra” devem aparecer como “Disciplinas Extracurriculares” ou “Extracurricular courses” (não confundir com Actividades Extracurriculares I e II), com ECTS associados. No Plano de Estudos Final aparecerão num campo à parte, fora do apuramento final da média de curso e do cálculo do bolo de ECTS; também vão aparecer no teu diploma de estudos (suplemento à carta de curso).
 - A **conversão para ECTS** para universidades fora da Europa é segundo as tabulações específicas que podem ser encontradas na página do NMPI: [aqui](https://aai.tecnico.ulisboa.pt/en/nucleo-de-mobilidade-e-parcerias-internacionais/english-do-tecnico-para-o-mundo/estudos/obtencao-de-creditos/acordos-bilaterais-de-cooperacao/).
 
 ### Mais alguma coisa?
 
-Sim, ao usar a aplicação deves garantir que os links associados a cada disciplina funcionam correctamente e apontam exactamente para as disciplinas em causa (nos casos em que as universidades não disponibilizam links para as UCs, coloca no campo das observações os seus conteúdos), de modo a que possamos avaliar as sinergias entre as UCs. 
+Sim, ao usar a aplicação maravilha deves garantir que os links associados a cada disciplina funcionam correctamente e apontam exactamente para as disciplinas em causa (nos casos em que as universidades não disponibilizam links para as UCs, coloca no campo das observações os seus conteúdos), de modo a que possamos avaliar as sinergias entre as UCs. 
 
 ### E o que faço com os documentos, depois de assinados?
 
@@ -44,7 +45,7 @@ Vais receber apenas o PEI se a tua mobilidade for para fora da Europa, e o PEI e
 
 ### Nota final
 
-Se a aplicação não estiver a funcionar (reporta, sff, o bug [aqui](mailto:mobilidadedei@gmail.com)), e façamos as coisas à moda antiga:
+Se a aplicação maravilha não estiver a funcionar, reporta, sff, o bug [aqui](mailto:mobilidadedei@gmail.com)) e aguarda serenamente. Em caso de desespero, façamos as coisas à moda antiga (o que é uma bela chatice):
 
 a) Primeiro tens de preencher um excel com os links, a Proposta de Learning Agreement (PLA):
 - Template da PLA: [aqui](https://github.com/lcoheur/mobilidade-DEI/raw/main/PLA.xlsx)
